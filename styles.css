@@ -32,3 +32,58 @@ main { width: min(1200px, calc(100% - 48px)); min-height: 42vh; margin: 0 auto; 
 @keyframes shimmer { to { background-position: -200% 0; } }
 @media (prefers-reduced-motion: reduce) { .spinner, .skeleton-card { animation: none; } .image-card { transition: none; } }
 @media (max-width: 560px) { .hero { min-height: 52vh; padding-bottom: 50px; } .hero-content { margin-top: 80px; text-align: left; } .intro { margin-left: 0; } #search-form { align-items: stretch; } #search-input { padding-left: 9px; font-size: 0.9rem; } button { padding: 12px 14px; } }
+
+
+.app-shell {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 0.75rem;
+}
+
+.brand {
+  font-size: 1.35rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: inherit;
+}
+
+.app-nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.image-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.save-btn {
+  align-self: flex-start;
+  padding: 0.3rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.detail-image {
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: 8px;
+}
